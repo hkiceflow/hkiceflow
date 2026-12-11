@@ -211,7 +211,7 @@
             text-anchor="middle"
             font-size="15"
             font-weight="bold"
-            fill="#FFFFFF">61</text>
+            fill="#FFFFFF">62</text>
 
            <!-- Rank badge -->
           <rect x="95.5" y="209"
@@ -477,7 +477,7 @@
             text-anchor="middle"
             font-size="15"
             font-weight="bold"
-            fill="#FFFFFF">23</text>
+            fill="#FFFFFF">24</text>
 
            <!-- Rank badge -->
           <rect x="535.5" y="209"
