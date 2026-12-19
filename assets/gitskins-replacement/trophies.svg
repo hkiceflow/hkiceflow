@@ -211,7 +211,7 @@
             text-anchor="middle"
             font-size="15"
             font-weight="bold"
-            fill="#FFFFFF">61</text>
+            fill="#FFFFFF">62</text>
 
            <!-- Rank badge -->
           <rect x="95.5" y="209"
@@ -344,7 +344,7 @@
             text-anchor="middle"
             font-size="15"
             font-weight="bold"
-            fill="#FFFFFF">532</text>
+            fill="#FFFFFF">521</text>
 
            <!-- Rank badge -->
           <rect x="315.5" y="209"
@@ -610,7 +610,7 @@
             text-anchor="middle"
             font-size="15"
             font-weight="bold"
-            fill="#FFFFFF">9</text>
+            fill="#FFFFFF">3</text>
 
            <!-- Rank badge -->
           <rect x="755.5" y="209"
@@ -876,7 +876,7 @@
             text-anchor="middle"
             font-size="15"
             font-weight="bold"
-            fill="#FFFFFF">81</text>
+            fill="#FFFFFF">58</text>
 
            <!-- Rank badge -->
           <rect x="315.5" y="392"
@@ -2185,7 +2185,7 @@
                 fill="#D6A72C"
                 font-size="11"
                 font-weight="700">
-                622
+                582
               </text>
 
               <rect x="755.5" y="745"
