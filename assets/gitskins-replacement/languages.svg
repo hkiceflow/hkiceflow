@@ -149,10 +149,10 @@
     <rect x="48" y="183" width="125" height="5" rx="2.5"
       fill="#293550"/>
 
-    <rect x="48" y="183" width="104.24"
+    <rect x="48" y="183" width="104.20"
       height="5" rx="2.5" fill="url(#accent)">
       <animate attributeName="width"
-        from="0" to="104.24"
+        from="0" to="104.20"
         dur="1.4s" fill="freeze"/>
     </rect>
     
@@ -189,10 +189,10 @@
     <rect x="376" y="183" width="125" height="5" rx="2.5"
       fill="#293550"/>
 
-    <rect x="376" y="183" width="0.38"
+    <rect x="376" y="183" width="0.42"
       height="5" rx="2.5" fill="url(#accent)">
       <animate attributeName="width"
-        from="0" to="0.38"
+        from="0" to="0.42"
         dur="1.4s" fill="freeze"/>
     </rect>
     
